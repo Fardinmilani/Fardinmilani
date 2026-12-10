@@ -8,13 +8,13 @@ I'm currently pursuing an M.Sc. in Industrial Engineering at the University of T
 
 ### Current work
 
-**OpsFlow** — a desktop application for visual discrete-event simulation, model experimentation and results analysis. In development.
+**OpsFlow** - a desktop application for visual discrete-event simulation, model experimentation and results analysis. In development.
 
 ### Selected projects
 
-- [HAZOP-Predict](https://github.com/Fardinmilani/Hazop-Predict) — process safety analysis using machine learning and multi-criteria risk assessment.
-- [UrbanFlow](https://github.com/Fardinmilani/UrbanFlow) — Python library for urban transport network analysis.
-- [Lensa](https://github.com/Fardinmilani/lensa-crypto-dashboard) — browser-based market analytics and strategy backtesting.
+- [HAZOP-Predict](https://github.com/Fardinmilani/Hazop-Predict) - process safety analysis using machine learning and multi-criteria risk assessment.
+- [UrbanFlow](https://github.com/Fardinmilani/UrbanFlow) - Python library for urban transport network analysis.
+- [Lensa](https://github.com/Fardinmilani/lensa-crypto-dashboard) - browser-based market analytics and strategy backtesting.
 
 ### Research
 
